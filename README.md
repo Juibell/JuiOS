@@ -1,6 +1,6 @@
 # JuiOS for Windows
 
-[简体中文](README.zh-CN.md) · [Windows releases](https://github.com/Juibell/JuiOS/releases/latest) · [Download mirror](https://file.juibell.com/JuiOS/) · [Web edition](https://www.juibell.com/)
+[简体中文](README.zh-CN.md) · [Windows releases](https://github.com/Juibell/JuiOS/releases/latest) · [Download mirror](https://file.juibell.com/JuiOS/) · [Web edition](https://www.juibell.com/juios)
 
 Explore a personal universe in JuiOS. Pilot a spacecraft, visit Earth, browse websites as planets in the star atlas, and play music with synced lyrics and a sound-reactive planet.
 

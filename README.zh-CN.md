@@ -1,6 +1,6 @@
 # JuiOS Windows 版
 
-[English](README.md) · [GitHub 发布页](https://github.com/Juibell/JuiOS/releases/latest) · [官方下载镜像](https://file.juibell.com/JuiOS/) · [网页版](https://www.juibell.com/)
+[English](README.md) · [GitHub 发布页](https://github.com/Juibell/JuiOS/releases/latest) · [官方下载镜像](https://file.juibell.com/JuiOS/) · [网页版](https://www.juibell.com/juios)
 
 驾驶飞船抵达地球，浏览以网站为行星的分享星图，或在音乐星球听歌、看同步歌词和随旋律变化的光效。
 
